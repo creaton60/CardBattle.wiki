@@ -1,1 +1,3 @@
-Welcome to the CardBattle wiki!
+* [[Kotlin]]
+* [[Feature]]
+* [[History]]
